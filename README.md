@@ -37,3 +37,15 @@ I'm focused on developing practical DevOps skills and building a strong technica
 ---
 
 *Always learning. Always building. Always improving.*
+
+
+<h3 align="center">Technologies & Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,bash,py,git&perline=6" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=githubactions,gitlab,prometheus,grafana,nginx,postgres&perline=6" />
+</p>
+
