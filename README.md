@@ -79,50 +79,31 @@ I'm focused on developing practical DevOps skills and building a strong technica
 
 
 
-
 <h2>Technologies & Tools</h2>
 
-<table width="100%" border="0">
-  <tr>
-    <!-- Column 1 -->
-    <td width="48%" valign="top" align="center">
-      <h3>CI/CD & Version Control</h3>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab" />
-      </p>
-    </td>
+<!-- First line -->
+<p align="left">
+  <strong>CI/CD &amp; Version Control</strong>
+  &emsp;&emsp;&emsp;
+  <strong>Infrastructure &amp; Automation</strong>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab"
+       height="48"/>
+  &emsp;&emsp;&emsp;
+  <img src="https://skillicons.dev/icons?i=linux,windows,bash,py"
+       height="48"/>
+</p>
 
-    <!-- Spacer -->
-    <td width="4%"></td>
-
-    <!-- Column 2 -->
-    <td width="48%" valign="top" align="center">
-      <h3>Infrastructure & Automation</h3>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=linux,windows,bash,py" />
-      </p>
-    </td>
-  </tr>
-
-  <tr>
-    <!-- Column 1 -->
-    <td width="48%" valign="top" align="center">
-      <h3>Containerization & Orchestration</h3>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=docker,kubernetes" />
-      </p>
-    </td>
-
-    <!-- Spacer -->
-    <td width="4%"></td>
-
-    <!-- Column 2 -->
-    <td width="48%" valign="top" align="center">
-      <h3>Monitoring & Observability</h3>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch" />
-      </p>
-    </td>
-  </tr>
-</table>
+<!-- Second line -->
+<p align="left">
+  <strong>Containerization &amp; Orchestration</strong>
+  &emsp;
+  <strong>Monitoring &amp; Observability</strong>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes"
+       height="48"/>
+  &emsp;&emsp;&emsp;&emsp;
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch"
+       height="48"/>
+</p>
 
