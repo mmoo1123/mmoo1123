@@ -34,22 +34,30 @@ I believe in learning by building real-world projects, solving technical problem
 
 I'm focused on developing practical DevOps skills and building a strong technical portfolio.
 
----
-<!-- Row 1 -->
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,windows,nginx" />
+
+<h2>Technologies & Tools</h2>
+
+<h3>Containerization & Orchestration</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes" />
 </p>
 
-<!-- Row 2 -->
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,githubactions,gitlab,bash,py" />
+<h3>CI/CD & Version Control</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab" />
 </p>
 
-<!-- Row 3 -->
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana,postgres,elasticsearch" />
+<h3>Infrastructure & Automation</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,windows,bash,py,nginx" />
 </p>
 
+<h3>Monitoring & Observability</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch" />
+</p>
+
+**Additional Tools:** Virtualization, Nexus Repository, PostgreSQL
 
 # Hi, I'm Mohammad Ali Habibi
 
