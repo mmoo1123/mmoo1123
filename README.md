@@ -27,10 +27,18 @@ I enjoy solving infrastructure challenges, automating repetitive tasks, and impr
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab" />
 </p>
 
-### 🖥️ Infrastructure & Automation
+### 🖥️ Systems & Virtualization
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,windows,bash,py,nginx" />
+  <img src="https://skillicons.dev/icons?i=linux,windows,nginx" />
+</p>
+
+- Virtualization
+
+### 🔧 Scripting & Automation
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=bash,py" />
 </p>
 
 ### 📊 Monitoring & Observability
@@ -39,7 +47,21 @@ I enjoy solving infrastructure challenges, automating repetitive tasks, and impr
   <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch" />
 </p>
 
-**Additional Technologies:** Virtualization, Nexus Repository, PostgreSQL, ELK Stack.
+- ELK Stack (Elasticsearch, Logstash, Kibana)
+
+### 🗄️ Databases & Artifact Management
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres" />
+</p>
+
+- Nexus Repository
+
+### 📜 Infrastructure as Code — Learning Focus
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=terraform" />
+</p>
 
 ---
 
