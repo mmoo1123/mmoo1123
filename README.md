@@ -49,3 +49,29 @@ I'm focused on developing practical DevOps skills and building a strong technica
   <img src="https://skillicons.dev/icons?i=githubactions,gitlab,prometheus,grafana,nginx,postgres&perline=6" />
 </p>
 
+
+
+
+<h2>Technologies & Tools</h2>
+
+<h3>Containerization & Orchestration</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes" />
+</p>
+
+<h3>CI/CD & Version Control</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab" />
+</p>
+
+<h3>Infrastructure & Automation</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,windows,bash,py,nginx" />
+</p>
+
+<h3>Monitoring & Observability</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch" />
+</p>
+
+**Additional Tools:** Virtualization, Nexus Repository, PostgreSQL
