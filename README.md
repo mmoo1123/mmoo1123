@@ -75,3 +75,54 @@ I'm focused on developing practical DevOps skills and building a strong technica
 </p>
 
 **Additional Tools:** Virtualization, Nexus Repository, PostgreSQL
+
+
+
+
+
+<h2>Technologies & Tools</h2>
+
+<table width="100%" border="0">
+  <tr>
+    <!-- Column 1 -->
+    <td width="48%" valign="top" align="center">
+      <h3>CI/CD & Version Control</h3>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab" />
+      </p>
+    </td>
+
+    <!-- Spacer -->
+    <td width="4%"></td>
+
+    <!-- Column 2 -->
+    <td width="48%" valign="top" align="center">
+      <h3>Infrastructure & Automation</h3>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=linux,windows,bash,py" />
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <!-- Column 1 -->
+    <td width="48%" valign="top" align="center">
+      <h3>Containerization & Orchestration</h3>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=docker,kubernetes" />
+      </p>
+    </td>
+
+    <!-- Spacer -->
+    <td width="4%"></td>
+
+    <!-- Column 2 -->
+    <td width="48%" valign="top" align="center">
+      <h3>Monitoring & Observability</h3>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch" />
+      </p>
+    </td>
+  </tr>
+</table>
+
