@@ -1,9 +1,9 @@
 
-# Hi, I'm Mohammad Ali 👋
+# 👋 Hi, I'm Mohammad Ali Habibi
 
 ### DevOps Engineer | Infrastructure Operations | Automation
 
-## About Me
+## 👨‍💻 About Me
 
 DevOps Engineer with 3 years of hands-on experience in production infrastructure operations and a strong background in systems administration.
 
@@ -13,28 +13,27 @@ I enjoy solving infrastructure challenges, automating repetitive tasks, and impr
 
 ---
 
-## Technologies & Tools
+## 🛠️ Technologies & Tools
 
-
-### Infrastructure & Automation
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,windows,bash,py,nginx" />
-</p>
-
-### CI/CD & Version Control
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab" />
-</p>
-
-### Containerization & Orchestration
+### 🐳 Containerization & Orchestration
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=docker,kubernetes" />
 </p>
 
-### Monitoring & Observability
+### ⚙️ CI/CD & Version Control
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab" />
+</p>
+
+### 🖥️ Infrastructure & Automation
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,windows,bash,py,nginx" />
+</p>
+
+### 📊 Monitoring & Observability
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch" />
@@ -44,7 +43,7 @@ I enjoy solving infrastructure challenges, automating repetitive tasks, and impr
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 ### 1. Containerized Application Platform
 
@@ -52,7 +51,7 @@ A multi-container application platform built using Docker Compose and PostgreSQL
 
 **Technologies:** Docker, Docker Compose, PostgreSQL
 
-[View Repository](YOUR_CONTAINERIZED_APP_REPOSITORY_URL)
+🔗 [View Repository](YOUR_CONTAINERIZED_APP_REPOSITORY_URL)
 
 ### 2. Linux Infrastructure Automation
 
@@ -60,11 +59,11 @@ Bash-based automation for Linux infrastructure administration and configuration 
 
 **Technologies:** Linux, Bash, ShellCheck, Bats
 
-[View Repository](YOUR_LINUX_AUTOMATION_REPOSITORY_URL)
+🔗 [View Repository](YOUR_LINUX_AUTOMATION_REPOSITORY_URL)
 
 ---
 
-## Current Focus
+## 🎯 Current Focus
 
 - Improving containerized application deployment workflows.
 - Developing Linux infrastructure automation and validation.
@@ -73,14 +72,13 @@ Bash-based automation for Linux infrastructure administration and configuration 
 
 ---
 
-## Professional Interests
+## 🌱 Professional Interests
 
 Site Reliability Engineering (SRE) | Cloud Security | DevSecOps | Cloud-Native Technologies
 
 ---
 
-## Connect With Me
+## 🤝 Connect With Me
 
 - GitHub: [mmoo1123](https://github.com/mmoo1123)
-- LinkedIn: [Add your LinkedIn profile]
-
+- LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
