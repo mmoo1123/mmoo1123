@@ -21,11 +21,20 @@ I enjoy solving infrastructure challenges, automating repetitive tasks, and impr
   <img src="https://skillicons.dev/icons?i=docker,kubernetes" />
 </p>
 
+- Docker
+- Docker Compose
+- Kubernetes
+
 ### ⚙️ CI/CD & Version Control
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab" />
 </p>
+
+- Git
+- GitHub
+- GitHub Actions
+- GitLab CI/CD
 
 ### 🖥️ Systems & Virtualization
 
@@ -33,6 +42,9 @@ I enjoy solving infrastructure challenges, automating repetitive tasks, and impr
   <img src="https://skillicons.dev/icons?i=linux,windows,nginx" />
 </p>
 
+- Linux
+- Windows Server
+- Nginx
 - Virtualization
 
 ### 🔧 Scripting & Automation
@@ -41,13 +53,21 @@ I enjoy solving infrastructure challenges, automating repetitive tasks, and impr
   <img src="https://skillicons.dev/icons?i=bash,py" />
 </p>
 
+- Shell Scripting (Bash)
+- Python
+
 ### 📊 Monitoring & Observability
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch" />
 </p>
 
-- ELK Stack (Elasticsearch, Logstash, Kibana)
+- Prometheus
+- Grafana
+- ELK Stack
+- Elasticsearch
+- Logstash
+- Kibana
 
 ### 🗄️ Databases & Artifact Management
 
@@ -55,13 +75,15 @@ I enjoy solving infrastructure challenges, automating repetitive tasks, and impr
   <img src="https://skillicons.dev/icons?i=postgres" />
 </p>
 
-- Nexus Repository
-
-### 📜 Infrastructure as Code — Learning Focus
+- PostgreSQL
+- 
+### 📜 Infrastructure as Code
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=terraform" />
 </p>
+
+- Terraform
 
 ---
 
