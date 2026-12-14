@@ -1,93 +1,85 @@
-# Hi, I'm Mr Grand Master 👋
 
-### Aspiring DevOps Engineer | Linux • Docker • Kubernetes
+# Hi, I'm Mohammad Ali Habibi 👋
 
-I'm passionate about Linux system administration, infrastructure automation, and modern DevOps practices.
+### DevOps Engineer | Infrastructure Operations | Automation
 
-My goal is to build reliable, scalable, and automated infrastructure through hands-on projects and continuous learning.
+## About Me
 
-### 🛠️ Technologies & Tools
+DevOps Engineer with 3 years of hands-on experience in production infrastructure operations and a strong background in systems administration.
 
-- **Linux:** System Administration, Users & Permissions, systemd, Networking, Storage, Troubleshooting
-- **Docker:** Dockerfiles, Images, Containers, Networking, Volumes, Docker Compose
-- **Kubernetes:** Workloads, Services, ConfigMaps, Secrets, Persistent Storage, StatefulSets, Scheduling
-- **Git & GitHub:** Version Control, Branching, Merging, Rebasing, Collaboration Workflows
-- **Other:** YAML, Networking Fundamentals
+Focused on containerized application deployment, CI/CD workflows, infrastructure automation, and monitoring, with an emphasis on building reliable, scalable, and maintainable systems.
 
-### 📚 Currently Learning
+I enjoy solving infrastructure challenges, automating repetitive tasks, and improving deployment and operational workflows through practical engineering.
 
-- Advanced Linux Administration
-- Kubernetes Administration
-- Git & GitHub Workflows
-- DevOps Best Practices
+---
 
-### 🚀 Future Learning Goals
+## Technologies & Tools
 
-- CI/CD & GitHub Actions
-- Infrastructure as Code (Ansible)
-- GitOps
-- Cloud Infrastructure
+### Containerization & Orchestration
 
-### 🎯 My Approach
-
-I believe in learning by building real-world projects, solving technical problems, documenting solutions, and continuously improving my skills.
-
-I'm focused on developing practical DevOps skills and building a strong technical portfolio.
-
-
-<h2>Technologies & Tools</h2>
-
-<h3>Containerization & Orchestration</h3>
 <p align="left">
   <img src="https://skillicons.dev/icons?i=docker,kubernetes" />
 </p>
 
-<h3>CI/CD & Version Control</h3>
+### CI/CD & Version Control
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab" />
 </p>
 
-<h3>Infrastructure & Automation</h3>
+### Infrastructure & Automation
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=linux,windows,bash,py,nginx" />
 </p>
 
-<h3>Monitoring & Observability</h3>
+### Monitoring & Observability
+
 <p align="left">
   <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch" />
 </p>
 
-**Additional Tools:** Virtualization, Nexus Repository, PostgreSQL
+**Additional Technologies:** Virtualization, Nexus Repository, PostgreSQL, ELK Stack.
 
-# Hi, I'm Mohammad Ali Habibi
+---
 
-### Junior DevOps Engineer | Infrastructure Operations | Automation
+## Featured Projects
 
-DevOps Engineer with 3 years of hands-on experience in production infrastructure operations and a strong background in systems administration.
+### 1. Containerized Application Platform
 
-Focused on containerized application deployment, CI/CD workflows, infrastructure automation, and monitoring, with an emphasis on building reliable and maintainable systems.
+A multi-container application platform built using Docker Compose and PostgreSQL, featuring persistent storage, health checks, and environment-based configuration.
 
-### Technical Focus
+**Technologies:** Docker, Docker Compose, PostgreSQL
 
-- Containerization & Orchestration
-- CI/CD & Automation
-- Linux Infrastructure
-- Monitoring & Observability
-- Infrastructure Reliability
+[View Repository](YOUR_CONTAINERIZED_APP_REPOSITORY_URL)
 
-### Technologies & Tools
+### 2. Linux Infrastructure Automation
 
-- **Containers:** Docker, Kubernetes
-- **CI/CD:** GitHub Actions, GitLab CI
-- **Monitoring:** Prometheus, Grafana, ELK Stack
-- **Systems:** Linux, Windows Server, Virtualization
-- **Automation:** Bash, Python
-- **Other:** Git, Nginx, Nexus Repository
+Bash-based automation for Linux infrastructure administration and configuration validation, with ShellCheck linting and Bats automated testing.
 
-### Selected Projects
+**Technologies:** Linux, Bash, ShellCheck, Bats
 
-<!-- Add verified repository links here -->
+[View Repository](YOUR_LINUX_AUTOMATION_REPOSITORY_URL)
 
-### Professional Interests
+---
 
-Site Reliability Engineering, Cloud Security, DevSecOps, and Cloud-Native Technologies.
+## Current Focus
+
+- Improving containerized application deployment workflows.
+- Developing Linux infrastructure automation and validation.
+- Building reliable CI/CD pipelines and monitoring workflows.
+- Strengthening infrastructure reliability and operational practices.
+
+---
+
+## Professional Interests
+
+Site Reliability Engineering (SRE) | Cloud Security | DevSecOps | Cloud-Native Technologies
+
+---
+
+## Connect With Me
+
+- GitHub: [mmoo1123](https://github.com/mmoo1123)
+- LinkedIn: [Add your LinkedIn profile]
+
