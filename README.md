@@ -35,50 +35,20 @@ I believe in learning by building real-world projects, solving technical problem
 I'm focused on developing practical DevOps skills and building a strong technical portfolio.
 
 ---
-
-*Always learning. Always building. Always improving.*
-
-
-<h3 align="center">Technologies & Tools</h3>
-
+<!-- Row 1 -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,bash,py,git&perline=6" />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,windows,nginx" />
 </p>
 
+<!-- Row 2 -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=githubactions,gitlab,prometheus,grafana,nginx,postgres&perline=6" />
+  <img src="https://skillicons.dev/icons?i=git,githubactions,gitlab,bash,py" />
 </p>
 
-
-<h2>Technologies & Tools</h2>
-
-<!-- First line -->
-<p align="left">
-  <strong>CI/CD &amp; Version Control</strong>
-  &emsp;&emsp;&emsp;
-  <strong>Infrastructure &amp; Automation</strong>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab"
-       height="48"/>
-  &emsp;&emsp;&emsp;
-  <img src="https://skillicons.dev/icons?i=linux,windows,bash,py"
-       height="48"/>
+<!-- Row 3 -->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,postgres,elasticsearch" />
 </p>
-
-<!-- Second line -->
-<p align="left">
-  <strong>Containerization &amp; Orchestration</strong>
-  &emsp;
-  <strong>Monitoring &amp; Observability</strong>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes"
-       height="48"/>
-  &emsp;&emsp;&emsp;&emsp;
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch"
-       height="48"/>
-</p>
-
-
 
 
 # Hi, I'm Mohammad Ali Habibi
