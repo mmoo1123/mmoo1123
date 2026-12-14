@@ -1,5 +1,5 @@
 
-# Hi, I'm Mohammad Ali Habibi 👋
+# Hi, I'm Mohammad Ali 👋
 
 ### DevOps Engineer | Infrastructure Operations | Automation
 
@@ -15,10 +15,11 @@ I enjoy solving infrastructure challenges, automating repetitive tasks, and impr
 
 ## Technologies & Tools
 
-### Containerization & Orchestration
+
+### Infrastructure & Automation
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes" />
+  <img src="https://skillicons.dev/icons?i=linux,windows,bash,py,nginx" />
 </p>
 
 ### CI/CD & Version Control
@@ -27,10 +28,10 @@ I enjoy solving infrastructure challenges, automating repetitive tasks, and impr
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab" />
 </p>
 
-### Infrastructure & Automation
+### Containerization & Orchestration
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,windows,bash,py,nginx" />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes" />
 </p>
 
 ### Monitoring & Observability
