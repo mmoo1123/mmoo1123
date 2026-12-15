@@ -43,7 +43,6 @@ I enjoy solving infrastructure challenges, automating repetitive tasks, and impr
 
 - Linux
 - Windows Server
-- Nginx
 - Virtualization
 
 ### 🔧 Scripting & Automation
