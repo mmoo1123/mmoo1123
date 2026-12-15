@@ -120,4 +120,4 @@ Site Reliability Engineering (SRE) | Cloud Security | DevSecOps | Cloud-Native T
 ## 🤝 Connect With Me
 
 - GitHub: [mmoo1123](https://github.com/mmoo1123)
-- Imail: mo.ali.habibii@gmail.com
+- Gmail : mo.ali.habibii@gmail.com
