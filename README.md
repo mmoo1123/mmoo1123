@@ -90,7 +90,7 @@ A multi-container application platform built using Docker Compose and PostgreSQL
 
 **Technologies:** Docker, Docker Compose, PostgreSQL
 
-🔗 [View Repository](YOUR_CONTAINERIZED_APP_REPOSITORY_URL)
+🔗 [View Repository](https://github.com/mmoo1123/containerized-application-platform)
 
 ### 2. Linux Infrastructure Automation
 
@@ -98,7 +98,7 @@ Bash-based automation for Linux infrastructure administration and configuration 
 
 **Technologies:** Linux, Bash, ShellCheck, Bats
 
-🔗 [View Repository](YOUR_LINUX_AUTOMATION_REPOSITORY_URL)
+🔗 [View Repository](https://github.com/mmoo1123/linux-infrastructure-automation)
 
 ---
 
@@ -120,4 +120,4 @@ Site Reliability Engineering (SRE) | Cloud Security | DevSecOps | Cloud-Native T
 ## 🤝 Connect With Me
 
 - GitHub: [mmoo1123](https://github.com/mmoo1123)
-- LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
+- Imail: [Your LinkedIn Profile](mo.ali.habibii@gmail.com)
