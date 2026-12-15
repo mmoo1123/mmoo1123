@@ -64,9 +64,6 @@ I enjoy solving infrastructure challenges, automating repetitive tasks, and impr
 - Prometheus
 - Grafana
 - ELK Stack
-- Elasticsearch
-- Logstash
-- Kibana
 
 ### 🗄️ Databases & Artifact Management
 
