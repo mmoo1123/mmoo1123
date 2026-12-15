@@ -71,7 +71,7 @@ I enjoy solving infrastructure challenges, automating repetitive tasks, and impr
 </p>
 
 - PostgreSQL
-- 
+
 ### 📜 Infrastructure as Code
 
 <p align="left">
