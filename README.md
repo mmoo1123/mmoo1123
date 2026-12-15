@@ -62,7 +62,7 @@ I enjoy solving infrastructure challenges, automating repetitive tasks, and impr
 
 - Prometheus
 - Grafana
-- ELK Stack
+- ELK Stack (Elasticsearch, Logstash, Kibana)
 
 ### 🗄️ Databases & Artifact Management
 
@@ -71,6 +71,7 @@ I enjoy solving infrastructure challenges, automating repetitive tasks, and impr
 </p>
 
 - PostgreSQL
+- Nexus Repository
 
 ### 📜 Infrastructure as Code
 
